@@ -1,0 +1,7 @@
+name: HunterBow
+version: '${project.version}'
+main: me.sun.hunterbow.HunterBow
+api-version: 1.18
+authors: [ Sun ]
+description: 使用弓來獲取任何物資
+website: mc.goldentw.com

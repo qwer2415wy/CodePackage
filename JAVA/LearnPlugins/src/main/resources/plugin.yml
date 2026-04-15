@@ -1,0 +1,14 @@
+name: LearnPlugins
+version: '${project.version}'
+main: me.sun.learnplugins.LearnPlugins
+api-version: 1.18
+authors: [ Sun ]
+description: Sun learn Plugins
+website: https://mc.goldentw.com
+commands:
+  god:
+    description: 無敵星星
+    usage: /<command>
+  feed:
+    description: 吃飽飽
+    usage: /<command>
