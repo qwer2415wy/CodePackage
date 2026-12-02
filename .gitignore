@@ -1,0 +1,10 @@
+# Build output / IDE
+target/
+.idea/
+*.iml
+.vs/
+x64/
+Debug/
+Release/
+*.user
+__pycache__/

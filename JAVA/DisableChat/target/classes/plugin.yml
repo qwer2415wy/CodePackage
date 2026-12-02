@@ -1,5 +1,0 @@
-name: DisableChat
-version: '1.0-SNAPSHOT'
-main: me.sun.disablechat.DisableChat
-api-version: '1.20'
-depend: [ ProtocolLib ]
